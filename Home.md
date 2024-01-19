@@ -4,4 +4,6 @@ Project description:
 
 Authors: Felix Meunier, Tuna Bolukbasi
 
-Custumer
+Customer: (PENDING)
+
+Customer email: (PENDING)

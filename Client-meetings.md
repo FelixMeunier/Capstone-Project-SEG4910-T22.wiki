@@ -1,6 +1,6 @@
 01/22/2024 - Preliminary meeting with Zaid Saeed
 
-Goals: 
+Goals
 - Obtain the contract
 - Identify the clients needs
 - Discuss the next steps
